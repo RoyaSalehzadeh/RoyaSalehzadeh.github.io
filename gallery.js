@@ -9,7 +9,7 @@
   shows as "Roji presenting at the Ingram research showcase" with the date "Nov 2026".
 */
 (function () {
-  var REPO = 'RoyaSalehzadeh/royasalehzadeh.github.io';
+  var REPO = 'RoyaSalehzadeh/RoyaSalehzadeh.github.io';
   var FOLDER = 'images/gallery';
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
