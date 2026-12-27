@@ -113,11 +113,8 @@ h3 { font-size: 1.04rem; font-weight: 600; margin: 0 0 6px; line-height: 1.4; }
 .plist.on-dark h3 { color: #fff; }
 .plist.on-dark p { color: #ead9d9; }
 .plist.on-dark summary, .plist.on-dark a { color: #fff; }
-.core-note { margin: 18px 0 0; font-size: 0.9rem; color: #ead9d9; }
 .core + .area { margin-top: 56px; border-top: none; padding-top: 0; }
-.badge.bci { color: var(--accent); background: #f6e7e7; }
-.core .badge.bci { background: #fff; }
-.badge.phd { color: #6b5428; background: #f4ecdc; }
+.core .badge.phd { color: #6b5428; background: #f4ecdc; }
 
 /* ---------- Home tiles ---------- */
 .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
