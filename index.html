@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=10">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -27,43 +27,54 @@
 
   <main>
     <section class="hero">
-      <p class="kicker">Ingram School of Engineering &middot; Texas State University</p>
-      <h1>Human-Centered Robotics and Neurotechnology Lab</h1>
-      <p class="mission">
-        We build closed-loop human-robot systems: robots that sense how the people around them are doing, including
-        attention, workload, perceived safety, and trust, and adapt how they act in response.
-      </p>
-      <div class="actions">
-        <a class="button" href="projects.html">Explore our research</a>
-        <a class="button ghost" href="team.html#join">Join the lab</a>
-        <a class="hiring" href="team.html#join">Recruiting PhD students</a>
+      <div>
+        <p class="kicker">Human-Centered Robotics and Neurotechnology Lab &middot; Texas State University</p>
+        <h1>Brain-computer interfaces for robots that understand people</h1>
+        <p class="mission">
+          We decode attention, workload, intent, and trust from EEG and other neural and physiological signals, and use
+          them so robots can adapt to the people they work with.
+        </p>
+        <div class="actions">
+          <a class="button" href="projects.html">Explore our research</a>
+          <a class="button ghost" href="team.html#join">Join the lab</a>
+          <a class="hiring" href="team.html#join">Recruiting PhD students</a>
+        </div>
       </div>
+      <ol class="loop hero-loop" aria-label="How our work fits together">
+        <li><strong>Sense</strong>EEG, eye tracking, and physiological signals from people working with robots.</li>
+        <li><strong>Decode</strong>Machine learning that estimates intent, workload, attention, and trust.</li>
+        <li><strong>Adapt</strong>Robots change how they move, assist, and communicate.</li>
+      </ol>
     </section>
 
-    <section class="tiles" aria-label="Research areas">
-      <a class="tile" href="projects.html#healthcare">
-        <img src="images/FES.jpg" alt="">
-        <span><small>Healthcare</small>Assistive and rehabilitation robotics</span>
-      </a>
-      <a class="tile" href="projects.html#manufacturing">
-        <img src="images/paricipantA.jpg" alt="">
-        <span><small>Manufacturing</small>Collaborative robots</span>
-      </a>
-      <a class="tile" href="projects.html#drones">
-        <img src="images/micro-uav-photo.jpg" alt="">
-        <span><small>Aerial robots</small>Drones for emergency response</span>
-      </a>
-      <a class="tile" href="projects.html#public-safety">
-        <img src="images/HRI-LEO.jpg" alt="">
-        <span><small>Public safety</small>Communication robots</span>
-      </a>
-    </section>
+    <a class="announce" href="projects.html#healthcare"><span>New</span>The lab received a Texas State Research Enhancement Program (REP) award for AI and robotics in dementia care &rarr;</a>
 
-    <section class="highlight">
-      <p class="kicker">Award</p>
-      <h2>Texas State Research Enhancement Program award</h2>
-      <p>The lab received a Research Enhancement Program (REP) award to advance AI and robotics for dementia care.</p>
-      <a href="projects.html#healthcare">About our healthcare work &rarr;</a>
+    <section>
+      <div class="section-head">
+        <h2>Where we apply it</h2>
+        <a href="projects.html">All projects &rarr;</a>
+      </div>
+      <div class="tiles">
+        <a class="tile" href="projects.html#cobots">
+          <em class="tile-chip">with BCI</em>
+          <img src="images/paricipantA.jpg" alt="">
+          <span><small>Manufacturing</small>Collaborative robots</span>
+        </a>
+        <a class="tile" href="projects.html#drones">
+          <em class="tile-chip">with BCI</em>
+          <img src="images/micro-uav-photo.jpg" alt="">
+          <span><small>Aerial robots</small>Drones</span>
+        </a>
+        <a class="tile" href="projects.html#healthcare">
+          <em class="tile-chip">with BCI</em>
+          <img src="images/FES.jpg" alt="">
+          <span><small>Healthcare</small>Assistive and care robotics</span>
+        </a>
+        <a class="tile" href="projects.html#communication">
+          <img src="images/HRI-LEO.jpg" alt="">
+          <span><small>Public safety</small>Communication robots</span>
+        </a>
+      </div>
     </section>
 
     <section class="split">

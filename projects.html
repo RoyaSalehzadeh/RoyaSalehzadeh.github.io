@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | HCRN Lab</title>
-  <meta name="description" content="Research projects in healthcare robotics, collaborative robots, drones, and brain-computer interfaces.">
+  <meta name="description" content="Brain-computer interfaces and neural sensing applied to collaborative robots, drones, assistive robotics, and communication robots.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="style.css?v=10">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -27,73 +27,76 @@
 
   <main>
     <p class="kicker">Research</p>
-    <h1 class="page-title">Robots that adapt to people</h1>
+    <h1 class="page-title">Brain-computer interfaces, applied to robots</h1>
     <p class="lede">
-      We decode human state from neural and physiological signals, feed it into robot decision-making and learning, and
-      test the resulting behavior with people. Our projects are grouped by the kind of robot and where it is used.
+      Our core is brain-computer interfaces and neural sensing. We apply them across different kinds of robots, from
+      collaborative arms to drones to assistive systems, so robots can understand and adapt to the people they work with.
     </p>
 
-    <nav class="jump" aria-label="Research areas" style="margin:0 0 8px">
-      <a href="#healthcare">Healthcare</a>
-      <a href="#manufacturing">Manufacturing</a>
-      <a href="#drones">Drones</a>
-      <a href="#public-safety">Public safety</a>
+    <nav class="jump" aria-label="Research areas" style="margin:0 0 36px">
       <a href="#bci">Brain-computer interfaces</a>
+      <a href="#cobots">Collaborative robots</a>
+      <a href="#drones">Drones</a>
+      <a href="#healthcare">Healthcare</a>
+      <a href="#communication">Communication robots</a>
     </nav>
 
-    <section class="area" id="healthcare">
-      <img src="images/FES.jpg" alt="A participant on a functional electrical stimulation cycling system">
-      <div>
-        <p class="kicker">Healthcare</p>
-        <h2>Assistive and rehabilitation robotics</h2>
-        <p class="area-desc">Systems that read a person&rsquo;s intent or cognitive state and adjust the support they give, from rehabilitation devices to care for people living with dementia.</p>
-        <ul class="plist">
-          <li>
-            <h3>AI and robotics for dementia care <span class="badge">Current</span></h3>
-            <p>Supported by a Texas State Research Enhancement Program (REP) award.</p>
-          </li>
-          <li>
-            <h3>Closed-loop EEG control of FES cycling for rehabilitation</h3>
-            <p>Brain signals that adjust a rehabilitation cycling system&rsquo;s cadence in real time, based on user intent.</p>
-            <details>
-              <summary>More</summary>
-              <p>This project extended EEG-based intention decoding to closed-loop control, integrating neural signals with a functional electrical stimulation (FES) cycling system. Photo: experimental FES cycling system, Akbari et al., RehabWeek.</p>
-            </details>
-          </li>
-        </ul>
-      </div>
+    <section class="core" id="bci">
+      <p class="kicker">Our core</p>
+      <h2>Brain-computer interfaces and neural sensing</h2>
+      <ol class="loop">
+        <li><strong>Sense</strong>EEG, eye tracking, and physiological signals recorded while people work with robots.</li>
+        <li><strong>Decode</strong>Machine learning that turns those signals into estimates of intent, workload, attention, and trust.</li>
+        <li><strong>Adapt</strong>Robots use the decoded state to change how they move, assist, and communicate.</li>
+      </ol>
+      <ul class="plist on-dark">
+        <li>
+          <h3>Leakage-safe cross-subject EEG decoding <span class="badge">Current</span></h3>
+          <p>EEG decoders that work for new people, evaluated with no data leakage between the people used for training and testing.</p>
+        </li>
+        <li>
+          <h3>Decoding finger numeral configurations from EEG</h3>
+          <p>Machine learning models that reliably tell apart the neural signatures of finger numeral configurations.</p>
+          <details>
+            <summary>More</summary>
+            <p>Classifying neural patterns associated with finger numeral configurations and event-related potentials, toward decoding human intention for adaptive interfaces.</p>
+            <p><a href="publications.html#j-fnc">Paper: <i>Journal of Numerical Cognition</i>, 2023</a></p>
+          </details>
+        </li>
+      </ul>
+      <p class="core-note">Projects below marked <span class="badge bci">BCI</span> use these methods with a specific robot.</p>
     </section>
 
-    <section class="area" id="manufacturing">
+    <section class="area" id="cobots">
       <img src="images/paricipantA.jpg" alt="A participant wearing an EEG cap works next to a collaborative robot">
       <div>
-        <p class="kicker">Manufacturing</p>
+        <p class="kicker">Manufacturing and maintenance</p>
         <h2>Collaborative robots</h2>
-        <p class="area-desc">Robot arms that share a workspace with people, and how their motion, behavior, and communication shape perceived safety and trust.</p>
+        <p class="area-desc">Robot arms and robot teammates that share work with people, and how their behavior shapes perceived safety and trust.</p>
         <ul class="plist">
           <li>
-            <h3>Neural and behavioral markers of perceived safety <span class="badge">Current</span></h3>
-            <p>How a collaborative robot&rsquo;s speed, proximity, and motion shape how safe people feel next to it.</p>
-            <details>
-              <summary>More</summary>
-              <p>Identifying EEG, eye-tracking, and behavioral markers of perceived safety, as a basis for robots that adapt their behavior to keep perceived safety high.</p>
-            </details>
+            <h3>Perceived safety in human-robot collaboration <span class="badge">Current</span> <span class="badge bci">BCI</span></h3>
+            <p>Neural, eye-tracking, and behavioral markers of how safe people feel next to a collaborative robot, and how its speed, proximity, and motion shape that.</p>
           </li>
           <li>
-            <h3>EEG signatures of responses to vulnerable and expressive robot behaviors</h3>
+            <h3>HELM: help-seeking robot teammates for shipboard maintenance <span class="badge">Current</span></h3>
+            <p>Robot teammates that know when and how to ask people for help during maintenance tasks.</p>
+          </li>
+          <li>
+            <h3>EEG responses to vulnerable and expressive robot behaviors <span class="badge bci">BCI</span></h3>
             <p>How a robot&rsquo;s expressivity and gestures change people&rsquo;s perceived safety, trust, and engagement.</p>
             <details>
               <summary>More</summary>
-              <p>EEG and behavioral data were collected during collaborative tasks while robot expressivity and gestures were varied, to understand how design features influence perceived safety, trust, and engagement.</p>
+              <p>EEG and behavioral data were collected during collaborative tasks while robot expressivity and gestures were varied.</p>
               <p><a href="publications.html#c-hri24">Paper: HRI Companion, 2024</a></p>
             </details>
           </li>
           <li>
             <h3>Purposeful human-robot communication in manufacturing</h3>
-            <p>A framework for communication that makes human-robot collaboration more reliable and transparent.</p>
+            <p>A review and framework for communication that makes human-robot collaboration more reliable and transparent.</p>
             <details>
               <summary>More</summary>
-              <p>A systematic review of human-robot collaboration systems that identified sources of uncertainty in collaborative tasks and analyzed how communication modalities affect trust and team performance.</p>
+              <p>A systematic review that identified sources of uncertainty in collaborative tasks and analyzed how communication modalities affect trust and team performance.</p>
               <p><a href="publications.html#j-access">Paper: <i>IEEE Access</i>, 2022</a></p>
             </details>
           </li>
@@ -105,20 +108,16 @@
       <img src="images/micro-uav-photo.jpg" alt="The micro-UAV built for emergency response">
       <div>
         <p class="kicker">Aerial robots</p>
-        <h2>Drones for emergency response</h2>
-        <p class="area-desc">Small drones that reach spaces responders cannot, and brain-computer interfaces for flying them.</p>
+        <h2>Drones</h2>
+        <p class="area-desc">Small drones for emergency response and inspection, and brain-computer interfaces for flying them.</p>
         <ul class="plist">
           <li>
-            <h3>Brain-Drone Race <span class="badge">Current</span></h3>
+            <h3>Brain-Drone Race <span class="badge">Current</span> <span class="badge bci">BCI</span></h3>
             <p>Flying drones in real time with EEG-based brain-computer interfaces, for research and hands-on student learning.</p>
-            <details>
-              <summary>More</summary>
-              <p>Decoding control commands from EEG to fly drones in real time, as a testbed for studying neural control under time pressure and as a platform for outreach.</p>
-            </details>
           </li>
           <li>
-            <h3>Lightweight drones for indoor missions <span class="badge">Current</span></h3>
-            <p>Compact drones for confined indoor spaces, building on our micro-UAV work for first responders.</p>
+            <h3>A modular indoor drone for thermal inspection <span class="badge">Current</span></h3>
+            <p>A modular drone with thermal sensing for inspection in emergency and industrial settings.</p>
           </li>
           <li>
             <h3>A lightweight micro-UAV for emergency response</h3>
@@ -133,7 +132,30 @@
       </div>
     </section>
 
-    <section class="area" id="public-safety">
+    <section class="area" id="healthcare">
+      <img src="images/FES.jpg" alt="A participant on a functional electrical stimulation cycling system">
+      <div>
+        <p class="kicker">Healthcare</p>
+        <h2>Assistive and care robotics</h2>
+        <p class="area-desc">Robots and devices that sense a person&rsquo;s state or intent and adjust the support they give, including care for people living with dementia.</p>
+        <ul class="plist">
+          <li>
+            <h3>Sensing people with dementia in human-robot interaction <span class="badge">Current</span></h3>
+            <p>How robots can sense the state of people living with dementia during interaction.</p>
+          </li>
+          <li>
+            <h3>Closed-loop EEG control of FES cycling for rehabilitation <span class="badge bci">BCI</span></h3>
+            <p>Brain signals that adjust a rehabilitation cycling system&rsquo;s cadence in real time, based on user intent.</p>
+            <details>
+              <summary>More</summary>
+              <p>EEG-based intention decoding integrated with a functional electrical stimulation (FES) cycling system for closed-loop control. Photo: experimental FES cycling system, Akbari et al., RehabWeek.</p>
+            </details>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="area" id="communication">
       <img src="images/HRI-LEO.jpg" alt="Teleoperated communication robot used in law enforcement studies">
       <div>
         <p class="kicker">Public safety</p>
@@ -141,32 +163,12 @@
         <p class="area-desc">Teleoperated robots that let officers and the public communicate remotely, and what makes people trust them.</p>
         <ul class="plist">
           <li>
-            <h3>Trust in teleoperated communication robots for law enforcement</h3>
+            <h3>Trust in teleoperated communication robots for law enforcement <span class="badge phd">PhD research</span></h3>
             <p>An NSF-funded study of how trust forms when officers and the public communicate through a robot.</p>
             <details>
               <summary>More</summary>
-              <p>We developed a teleoperated communication robot with audio, video, and display interfaces, and examined how robot design and communication modalities influence trust in public safety contexts.</p>
+              <p>Dr. Salehzadeh&rsquo;s doctoral research at The University of Alabama. The team developed a teleoperated communication robot with audio, video, and display interfaces, and examined how robot design and communication modalities influence trust in public safety contexts.</p>
               <p><a href="publications.html#j-leo">Paper: <i>ACM Transactions on Human-Robot Interaction</i>, 2025</a></p>
-            </details>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="area" id="bci">
-      <img src="images/FNC.jpg" alt="Presentation on EEG decoding of finger numeral configurations">
-      <div>
-        <p class="kicker">Methods</p>
-        <h2>Brain-computer interfaces</h2>
-        <p class="area-desc">The decoding methods underneath our robot work: machine learning that turns EEG into reliable estimates of intent and state.</p>
-        <ul class="plist">
-          <li>
-            <h3>Decoding finger numeral configurations from EEG</h3>
-            <p>Machine learning models that reliably tell apart the neural signatures of finger numeral configurations.</p>
-            <details>
-              <summary>More</summary>
-              <p>Classifying neural patterns associated with finger numeral configurations and event-related potentials, toward decoding human intention for adaptive interfaces.</p>
-              <p><a href="publications.html#j-fnc">Paper: <i>Journal of Numerical Cognition</i>, 2023</a></p>
             </details>
           </li>
         </ul>
