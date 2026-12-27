@@ -8,152 +8,145 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 </head>
 <body>
   <header class="site-header">
     <div class="bar">
-      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="40" height="40"><span class="brand-text"><strong>HCRN Lab</strong><span>Texas State University</span></span></a>
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="38" height="38"><span><strong>HCRN Lab</strong><span>Texas State University</span></span></a>
       <nav class="nav" aria-label="Main">
         <a href="projects.html">Research</a>
-        <a href="team.html">Team</a>
+        <a href="team.html">People</a>
         <a href="publications.html">Publications</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="activities.html">Service</a>
-        <a href="index.html#join">Join Us</a>
-        <a href="index.html#contact">Contact</a>
+        <a class="nav-cta" href="team.html#join">Join us</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="lab-hero">
+    <section class="hero">
       <div>
-        <p class="kicker">Texas State University &middot; Ingram School of Engineering</p>
+        <p class="kicker">Ingram School of Engineering &middot; Texas State University</p>
         <h1>Human-Centered Robotics and Neurotechnology Lab</h1>
         <p class="mission">
-          We build closed-loop human-robot systems: robots that continuously infer the cognitive and affective state of
-          the people they work with and adapt their decisions in response. By coupling neurotechnology, including
-          EEG-based brain-computer interfaces, eye tracking, and physiological sensing, with robot decision-making and
-          learning, we let signals such as attention, workload, perceived safety, and trust directly shape how robots
-          plan, act, and communicate. Our testbeds span collaborative manipulators, aerial robots, and social robots.
+          We build closed-loop human-robot systems: robots that infer the cognitive and affective state of the people
+          they work with, such as attention, workload, perceived safety, and trust, and adapt how they act in response.
         </p>
+        <a class="hiring" href="team.html#join">Recruiting PhD students</a>
         <div class="actions">
-          <a class="button" href="projects.html">Our research</a>
-          <a class="button ghost" href="publications.html">Publications</a>
+          <a class="button" href="projects.html">Explore our research</a>
+          <a class="button ghost" href="team.html">Meet the lab</a>
         </div>
       </div>
-      <img class="logo-big" src="images/logo.svg" alt="HCRN Lab logo" width="120" height="120">
+      <img class="hero-img" src="images/paricipantA.jpg" alt="A study participant wearing an EEG cap works on a tabletop task next to a collaborative robot">
     </section>
 
-    <div class="callout">
-      <h3>We are hiring PhD students</h3>
-      <p>
-        The lab is recruiting PhD students interested in robotics, brain-computer interfaces, and machine learning.
-        <a href="#join">See how to join</a>.
-      </p>
-    </div>
-
     <section>
-      <h2>Research areas</h2>
-      <div class="areas">
-        <article>
-          <h3>Neural and Physiological Decoding of Human State</h3>
-          <p>Estimating attention, cognitive workload, intent, and trust from EEG, eye tracking, and physiological signals in real time, using machine learning models that remain reliable during natural, physical interaction with robots.</p>
-          <a href="projects.html">Learn more &rarr;</a>
-        </article>
-        <article>
-          <h3>Human-Aware Robot Decision-Making and Learning</h3>
-          <p>Closing the loop between human and robot: decision-making and learning methods that use decoded human state as feedback, so robots adapt their speed, proximity, autonomy, and communication to the person in front of them.</p>
-          <a href="projects.html">Learn more &rarr;</a>
-        </article>
-        <article>
-          <h3>Perceived Safety and Trust in Human-Robot Teaming</h3>
-          <p>Characterizing how people judge the safety and trustworthiness of collaborative manipulators and aerial robots, and turning those judgments into measurable objectives for robot behavior.</p>
-          <a href="projects.html">Learn more &rarr;</a>
-        </article>
+      <div class="themes">
+        <div>
+          <p class="num">01</p>
+          <h3>Decoding human state</h3>
+          <p>Real-time estimates of attention, workload, intent, and trust from EEG, eye tracking, and physiological signals, reliable during physical interaction with robots.</p>
+        </div>
+        <div>
+          <p class="num">02</p>
+          <h3>Human-aware robot decisions</h3>
+          <p>Decision-making and learning methods that use decoded human state as feedback, so robots adapt their speed, proximity, autonomy, and communication.</p>
+        </div>
+        <div>
+          <p class="num">03</p>
+          <h3>Perceived safety and trust</h3>
+          <p>How people judge the safety and trustworthiness of collaborative arms and drones, turned into measurable objectives for robot behavior.</p>
+        </div>
       </div>
     </section>
 
     <section>
-      <h2>News</h2>
-      <ul class="news">
-        <li><time>2026</time><span>Roji Gupta joined the lab as a master&rsquo;s student. Welcome, Roji!</span></li>
-        <li><time>2026</time><span>Mahesh Ghimire joined the lab as an undergraduate researcher. Welcome, Mahesh!</span></li>
-        <li><time>2026</time><span>Ayush Khadka joined the lab as an undergraduate researcher. Welcome, Ayush!</span></li>
-        <li><time>2026</time><span>The Human-Centered Robotics and Neurotechnology Lab launched at Texas State University.</span></li>
-        <li><time>2026</time><span>&ldquo;System Design and Evaluation of a Lightweight Micro-UAV for Emergency Response&rdquo; published in <i>Drones</i>.</span></li>
-        <li><time>2025</time><span>&ldquo;Teleoperated Communication Robot: A Law Enforcement Perspective&rdquo; published in <i>ACM Transactions on Human-Robot Interaction</i>.</span></li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Principal investigator</h2>
-      <div class="pi">
-        <img src="images/roya.jpg" alt="Portrait of Roya Salehzadeh">
-        <div>
-          <h3>Roya Salehzadeh, Ph.D.</h3>
-          <p class="muted">Assistant Professor, Ingram School of Engineering</p>
-          <p>
-            Dr. Salehzadeh&rsquo;s research focuses on human-robot interaction, brain-computer interfaces, and robot
-            decision-making and learning for adaptive, human-aware robotic systems. She received her Ph.D. in Mechanical Engineering and M.S. in Computer
-            Science from The University of Alabama, and was previously an Assistant Professor at Lawrence Technological
-            University.
-          </p>
-          <p><a href="team.html">Meet the team &rarr;</a></p>
-        </div>
+      <div class="section-head">
+        <h2>Current projects</h2>
+        <a href="projects.html">All projects &rarr;</a>
       </div>
-    </section>
-
-    <section id="join">
-      <h2>Join the lab</h2>
-      <div class="join">
-        <article>
-          <h3>Prospective PhD students</h3>
-          <p>
-            We are recruiting PhD students with a background in mechanical, electrical, or computer engineering, computer
-            science, or a related field, and an interest in robotics, brain-computer interfaces, or machine learning.
-            Email your CV, transcripts, and a short note on the research you would like to do, with the subject line
-            &ldquo;Prospective PhD student.&rdquo;
-          </p>
-          <a class="button" href="mailto:azo29@txstate.edu?subject=Prospective%20PhD%20student">Email Dr. Salehzadeh</a>
+      <div class="cards">
+        <article class="card">
+          <div class="media"><img src="images/art-safety.svg" alt=""></div>
+          <div class="body">
+            <h3>Neural and behavioral markers of perceived safety</h3>
+            <p>How robot speed, proximity, and motion shape how safe people feel next to a collaborative robot.</p>
+            <ul class="tags"><li>EEG</li><li>Eye tracking</li><li>Cobots</li></ul>
+          </div>
         </article>
-        <article>
-          <h3>Undergraduate and master&rsquo;s students</h3>
-          <p>
-            Texas State students who want hands-on research experience with robots, drones, EEG, or machine learning are
-            welcome to reach out. Send your CV and a few sentences about what interests you.
-          </p>
-          <a class="button ghost" href="mailto:azo29@txstate.edu?subject=Research%20opportunity%20in%20the%20HCRN%20Lab">Get in touch</a>
+        <article class="card">
+          <div class="media"><img src="images/art-brain-drone.svg" alt=""></div>
+          <div class="body">
+            <h3>Brain-Drone Race</h3>
+            <p>Flying drones in real time with EEG-based brain-computer interfaces, for research and hands-on student learning.</p>
+            <ul class="tags"><li>BCI</li><li>Drones</li></ul>
+          </div>
+        </article>
+        <article class="card">
+          <div class="media"><img src="images/art-indoor-drone.svg" alt=""></div>
+          <div class="body">
+            <h3>Lightweight drones for indoor missions</h3>
+            <p>Compact drones for confined indoor spaces and emergency response, building on our micro-UAV work.</p>
+            <ul class="tags"><li>Drones</li><li>System design</li></ul>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="contact-grid">
-        <div>
-          <p class="k">Email</p>
-          <p><a href="mailto:azo29@txstate.edu">azo29@txstate.edu</a></p>
-        </div>
-        <div>
-          <p class="k">Office</p>
-          <p>IGRM 4311</p>
-        </div>
-        <div>
-          <p class="k">Address</p>
-          <p>Ingram School of Engineering<br>Texas State University<br>San Marcos, TX</p>
-        </div>
+    <section class="split">
+      <div>
+        <h2>News</h2>
+        <ul class="news">
+          <li><time>2026</time><span>Roji Gupta, Mahesh Ghimire, and Ayush Khadka joined the lab. Welcome!</span></li>
+          <li><time>2026</time><span>The Human-Centered Robotics and Neurotechnology Lab launched at Texas State University.</span></li>
+          <li><time>2026</time><span>&ldquo;System Design and Evaluation of a Lightweight Micro-UAV for Emergency Response&rdquo; published in <i>Drones</i>.</span></li>
+          <li><time>2025</time><span>&ldquo;Teleoperated Communication Robot: A Law Enforcement Perspective&rdquo; published in <i>ACM Transactions on Human-Robot Interaction</i>.</span></li>
+        </ul>
       </div>
+      <aside>
+        <div class="side-card">
+          <div class="pi-mini">
+            <img src="images/roya.jpg" alt="Portrait of Roya Salehzadeh">
+            <div>
+              <h3>Roya Salehzadeh, Ph.D.</h3>
+              <p>Assistant Professor &middot; Director</p>
+            </div>
+          </div>
+          <p>Human-robot interaction, brain-computer interfaces, and learning for adaptive, human-aware robots.</p>
+          <a href="pi.html">Full profile &rarr;</a>
+        </div>
+        <div class="side-card">
+          <h3>Join the lab</h3>
+          <p>We are recruiting PhD students, and we welcome Texas State undergraduate and master&rsquo;s students who want research experience.</p>
+          <a href="team.html#join">How to join &rarr;</a>
+        </div>
+      </aside>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="bar">
-      <span>&copy; 2026 Human-Centered Robotics and Neurotechnology Lab &middot; Ingram School of Engineering, Texas State University</span>
-      <a href="mailto:azo29@txstate.edu">azo29@txstate.edu</a>
+  <footer class="site-footer" id="contact">
+    <div class="foot">
+      <div>
+        <strong>Human-Centered Robotics and Neurotechnology Lab</strong>
+        <p>Ingram School of Engineering, Texas State University<br>IGRM 4311 &middot; San Marcos, TX</p>
+      </div>
+      <div>
+        <p class="k">Contact</p>
+        <p><a href="mailto:azo29@txstate.edu">azo29@txstate.edu</a></p>
+      </div>
+      <div>
+        <p class="k">Elsewhere</p>
+        <p class="links">
+          <a href="https://scholar.google.com/citations?user=mg-GJgMAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+          <a href="https://orcid.org/0000-0002-6522-7615" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="https://www.linkedin.com/in/roya-salehzadeh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/RoyaSalehzadeh" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </p>
+      </div>
     </div>
+    <div class="foot-base">&copy; 2026 Human-Centered Robotics and Neurotechnology Lab</div>
   </footer>
 </body>
 </html>
