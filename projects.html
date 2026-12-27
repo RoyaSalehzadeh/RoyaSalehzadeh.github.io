@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -20,6 +20,8 @@
         <a href="team.html">People</a>
         <a href="publications.html">Publications</a>
         <a href="gallery.html">Gallery</a>
+        <a href="pi.html#teaching">Teaching</a>
+        <a href="pi.html#service">Service</a>
         <a class="nav-cta" href="team.html#join">Join us</a>
       </nav>
     </div>
@@ -41,29 +43,28 @@
       <a href="#communication">Communication robots</a>
     </nav>
 
-    <section class="core" id="bci">
-      <p class="kicker">Our core</p>
-      <h2>Brain-computer interfaces and neural sensing</h2>
-      <ol class="loop">
-        <li><strong>Sense</strong>EEG, eye tracking, and physiological signals recorded while people work with robots.</li>
-        <li><strong>Decode</strong>Machine learning that turns those signals into estimates of intent, workload, attention, and trust.</li>
-        <li><strong>Adapt</strong>Robots use the decoded state to change how they move, assist, and communicate.</li>
-      </ol>
-      <ul class="plist on-dark">
-        <li>
-          <h3>Leakage-safe cross-subject EEG decoding <span class="badge">Current</span></h3>
-          <p>EEG decoders that work for new people, evaluated with no data leakage between the people used for training and testing.</p>
-        </li>
-        <li>
-          <h3>Decoding finger numeral configurations from EEG</h3>
-          <p>Machine learning models that reliably tell apart the neural signatures of finger numeral configurations.</p>
-          <details>
-            <summary>More</summary>
-            <p>Classifying neural patterns associated with finger numeral configurations and event-related potentials, toward decoding human intention for adaptive interfaces.</p>
-            <p><a href="publications.html#j-fnc">Paper: <i>Journal of Numerical Cognition</i>, 2023</a></p>
-          </details>
-        </li>
-      </ul>
+    <section class="area" id="bci">
+      <img src="images/FNC.jpg" alt="Presentation on EEG decoding of finger numeral configurations">
+      <div>
+        <p class="kicker">Methods</p>
+        <h2>Brain-computer interfaces</h2>
+        <p class="area-desc">The decoding methods underneath our robot work: machine learning that turns EEG and other neural and physiological signals into reliable estimates of intent, workload, attention, and trust.</p>
+        <ul class="plist">
+          <li>
+            <h3>Leakage-safe cross-subject EEG decoding <span class="badge">Current</span></h3>
+            <p>EEG decoders that work for new people, evaluated with no data leakage between the people used for training and testing.</p>
+          </li>
+          <li>
+            <h3>Decoding finger numeral configurations from EEG</h3>
+            <p>Machine learning models that reliably tell apart the neural signatures of finger numeral configurations.</p>
+            <details>
+              <summary>More</summary>
+              <p>Classifying neural patterns associated with finger numeral configurations and event-related potentials, toward decoding human intention for adaptive interfaces.</p>
+              <p><a href="publications.html#j-fnc">Paper: <i>Journal of Numerical Cognition</i>, 2023</a></p>
+            </details>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section class="area" id="cobots">

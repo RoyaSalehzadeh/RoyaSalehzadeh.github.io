@@ -102,18 +102,6 @@ h3 { font-size: 1.04rem; font-weight: 600; margin: 0 0 6px; line-height: 1.4; }
 .announce span { flex: none; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--accent); border-radius: 999px; padding: 2px 10px; }
 .announce + section { margin-top: 56px; }
 
-/* Research page core section */
-.core { background: var(--accent); color: #f1e6e6; border-radius: var(--radius); padding: 40px 44px; }
-.core .kicker { color: #e9d9b8; }
-.core h2 { color: #fff; }
-.core .loop { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 8px 0 32px; }
-.core .loop li + li { margin-top: 0; }
-.core .loop li:not(:last-child)::after { display: none; }
-.plist.on-dark li { border-top-color: rgba(255,255,255,0.2); }
-.plist.on-dark h3 { color: #fff; }
-.plist.on-dark p { color: #ead9d9; }
-.plist.on-dark summary, .plist.on-dark a { color: #fff; }
-.core + .area { margin-top: 56px; border-top: none; padding-top: 0; }
 .badge.past { color: var(--ink-3); background: var(--paper-2); }
 
 /* ---------- Home tiles ---------- */
