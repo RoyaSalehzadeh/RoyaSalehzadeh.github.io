@@ -114,7 +114,7 @@ h3 { font-size: 1.04rem; font-weight: 600; margin: 0 0 6px; line-height: 1.4; }
 .plist.on-dark p { color: #ead9d9; }
 .plist.on-dark summary, .plist.on-dark a { color: #fff; }
 .core + .area { margin-top: 56px; border-top: none; padding-top: 0; }
-.core .badge.phd { color: #6b5428; background: #f4ecdc; }
+.badge.past { color: var(--ink-3); background: var(--paper-2); }
 
 /* ---------- Home tiles ---------- */
 .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
