@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -19,6 +19,7 @@
         <a href="projects.html">Research</a>
         <a href="team.html">People</a>
         <a href="publications.html">Publications</a>
+        <a href="gallery.html">Gallery</a>
         <a class="nav-cta" href="team.html#join">Join us</a>
       </nav>
     </div>
@@ -26,79 +27,50 @@
 
   <main>
     <section class="hero">
-      <div>
-        <p class="kicker">Ingram School of Engineering &middot; Texas State University</p>
-        <h1>Human-Centered Robotics and Neurotechnology Lab</h1>
-        <p class="mission">
-          We build closed-loop human-robot systems: robots that infer the cognitive and affective state of the people
-          they work with, such as attention, workload, perceived safety, and trust, and adapt how they act in response.
-        </p>
+      <p class="kicker">Ingram School of Engineering &middot; Texas State University</p>
+      <h1>Human-Centered Robotics and Neurotechnology Lab</h1>
+      <p class="mission">
+        We build closed-loop human-robot systems: robots that sense how the people around them are doing, including
+        attention, workload, perceived safety, and trust, and adapt how they act in response.
+      </p>
+      <div class="actions">
+        <a class="button" href="projects.html">Explore our research</a>
+        <a class="button ghost" href="team.html#join">Join the lab</a>
         <a class="hiring" href="team.html#join">Recruiting PhD students</a>
-        <div class="actions">
-          <a class="button" href="projects.html">Explore our research</a>
-          <a class="button ghost" href="team.html">Meet the lab</a>
-        </div>
-      </div>
-      <img class="hero-img" src="images/paricipantA.jpg" alt="A study participant wearing an EEG cap works on a tabletop task next to a collaborative robot">
-    </section>
-
-    <section>
-      <div class="themes">
-        <div>
-          <p class="num">01</p>
-          <h3>Decoding human state</h3>
-          <p>Real-time estimates of attention, workload, intent, and trust from EEG, eye tracking, and physiological signals, reliable during physical interaction with robots.</p>
-        </div>
-        <div>
-          <p class="num">02</p>
-          <h3>Human-aware robot decisions</h3>
-          <p>Decision-making and learning methods that use decoded human state as feedback, so robots adapt their speed, proximity, autonomy, and communication.</p>
-        </div>
-        <div>
-          <p class="num">03</p>
-          <h3>Perceived safety and trust</h3>
-          <p>How people judge the safety and trustworthiness of collaborative arms and drones, turned into measurable objectives for robot behavior.</p>
-        </div>
       </div>
     </section>
 
-    <section>
-      <div class="section-head">
-        <h2>Current projects</h2>
-        <a href="projects.html">All projects &rarr;</a>
-      </div>
-      <div class="cards">
-        <article class="card">
-          <div class="media"><img src="images/art-safety.svg" alt=""></div>
-          <div class="body">
-            <h3>Neural and behavioral markers of perceived safety</h3>
-            <p>How robot speed, proximity, and motion shape how safe people feel next to a collaborative robot.</p>
-            <ul class="tags"><li>EEG</li><li>Eye tracking</li><li>Cobots</li></ul>
-          </div>
-        </article>
-        <article class="card">
-          <div class="media"><img src="images/art-brain-drone.svg" alt=""></div>
-          <div class="body">
-            <h3>Brain-Drone Race</h3>
-            <p>Flying drones in real time with EEG-based brain-computer interfaces, for research and hands-on student learning.</p>
-            <ul class="tags"><li>BCI</li><li>Drones</li></ul>
-          </div>
-        </article>
-        <article class="card">
-          <div class="media"><img src="images/art-indoor-drone.svg" alt=""></div>
-          <div class="body">
-            <h3>Lightweight drones for indoor missions</h3>
-            <p>Compact drones for confined indoor spaces and emergency response, building on our micro-UAV work.</p>
-            <ul class="tags"><li>Drones</li><li>System design</li></ul>
-          </div>
-        </article>
-      </div>
+    <section class="tiles" aria-label="Research areas">
+      <a class="tile" href="projects.html#healthcare">
+        <img src="images/FES.jpg" alt="">
+        <span><small>Healthcare</small>Assistive and rehabilitation robotics</span>
+      </a>
+      <a class="tile" href="projects.html#manufacturing">
+        <img src="images/paricipantA.jpg" alt="">
+        <span><small>Manufacturing</small>Collaborative robots</span>
+      </a>
+      <a class="tile" href="projects.html#drones">
+        <img src="images/micro-uav-photo.jpg" alt="">
+        <span><small>Aerial robots</small>Drones for emergency response</span>
+      </a>
+      <a class="tile" href="projects.html#public-safety">
+        <img src="images/HRI-LEO.jpg" alt="">
+        <span><small>Public safety</small>Communication robots</span>
+      </a>
+    </section>
+
+    <section class="highlight">
+      <p class="kicker">Award</p>
+      <h2>Texas State Research Enhancement Program award</h2>
+      <p>The lab received a Research Enhancement Program (REP) award to advance AI and robotics for dementia care.</p>
+      <a href="projects.html#healthcare">About our healthcare work &rarr;</a>
     </section>
 
     <section class="split">
       <div>
         <h2>News</h2>
         <ul class="news">
+          <li><time>2026</time><span>Awarded a Texas State Research Enhancement Program (REP) grant for AI and robotics in dementia care.</span></li>
           <li><time>2026</time><span>Roji Gupta, Mahesh Ghimire, and Ayush Khadka joined the lab. Welcome!</span></li>
           <li><time>2026</time><span>The Human-Centered Robotics and Neurotechnology Lab launched at Texas State University.</span></li>
           <li><time>2026</time><span>&ldquo;System Design and Evaluation of a Lightweight Micro-UAV for Emergency Response&rdquo; published in <i>Drones</i>.</span></li>
@@ -117,12 +89,15 @@
           <p>Human-robot interaction, brain-computer interfaces, and learning for adaptive, human-aware robots.</p>
           <a href="pi.html">Full profile &rarr;</a>
         </div>
-        <div class="side-card">
-          <h3>Join the lab</h3>
-          <p>We are recruiting PhD students, and we welcome Texas State undergraduate and master&rsquo;s students who want research experience.</p>
-          <a href="team.html#join">How to join &rarr;</a>
-        </div>
       </aside>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Lab life</h2>
+        <a href="gallery.html">All photos &rarr;</a>
+      </div>
+      <div class="gallery strip" data-gallery data-limit="4"></div>
     </section>
   </main>
 
@@ -148,5 +123,6 @@
     </div>
     <div class="foot-base">&copy; 2026 Human-Centered Robotics and Neurotechnology Lab</div>
   </footer>
+  <script src="gallery.js?v=1"></script>
 </body>
 </html>
